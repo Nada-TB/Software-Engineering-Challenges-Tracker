@@ -2,6 +2,8 @@
 
 This page tracks all the challenges I take to build and expand my software engineering skills. Each row shows the project, its goal, skill level at start, learning achieved, estimated vs real completion time, and repository link.
 
+![date](https://img.shields.io/badge/Start%20date:Sept%2019,%202025-8A2BE2)
+
 ---
 
 ## **Challenges Tracker**
