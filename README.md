@@ -33,3 +33,5 @@ This page tracks all the challenges I take to build and expand my software engin
 
 - Managing loops and state to handle repeated user actions efficiently
 - Refactoring code was time-consuming: Writing working code was straightforward, but reorganizing it into a clean, modular structure required creating a mental model of program flow
+
+---
